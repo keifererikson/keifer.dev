@@ -4,13 +4,12 @@ Welcome to the repository for my personal portfolio site. This site showcases my
 
 ## Overview
 
-This site is built using [Astro](https://astro.build/), and [TypeScript](https://www.typescriptlang.org/). It serves as a platform to present my professional work, blog posts, and other relevant information.
+This site is built using [Astro](https://astro.build/), and [TypeScript](https://www.typescriptlang.org/). It serves as a platform to present my professional work and other relevant information.
 
 ## Features
 
 - **Responsive Design**: Optimized for various screen sizes and devices.
 - **Projects Showcase**: Highlights my key projects with detailed descriptions and links to the repositories.
-- **Blog**: Includes articles on web development, programming, and other topics of interest.
 
 ## Technologies Used
 
